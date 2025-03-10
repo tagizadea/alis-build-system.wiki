@@ -1,7 +1,7 @@
 ## Welcome to the alis-build-system wiki!
 
 Sample:
-`
+<pre><code>
 # 1) COMMENT
 # 2) Var declaration. It should end with semicolon
 let a;
@@ -48,4 +48,4 @@ while(i > 0){
     print(i, " ")
     i = i - 1
 }
-`
+</code></pre>
