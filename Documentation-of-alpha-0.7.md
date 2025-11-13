@@ -113,10 +113,16 @@ Inverse operator: !
 
 ### Native Functions Reference:
 **print:** just prints given value
+
 **timeNow:** returns current system time
+
 **floor:** floors given number
+
 **max:** returns maximum of two values
+
 **min:** returns minimum of two values
+
 **system:** runs system command. You should give commands as a string
+
 **track:** tracks source files and returns a string list which you need to compile. You should give string list as argument
 
