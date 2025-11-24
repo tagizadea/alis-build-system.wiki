@@ -1,4 +1,7 @@
 ## Ali's Build System 0.7 ALPHA | Documentation
+
+!!!*To use ABS, you just need to run app with one argument. That argument is the name of script file you want to start from and run. If you do not give that argument, ABS by default, will search for main.abs file in current folder*!!!
+
 ### Variable Declaration:
 
     let a;
